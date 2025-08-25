@@ -1,0 +1,16 @@
+{
+  "extends": ["next/core-web-vitals"],
+  "rules": {
+    "css.lint.unknownAtRules": "ignore"
+  },
+  "overrides": [
+    {
+      "files": ["*.css"],
+      "rules": {
+        "css.lint.unknownAtRules": "ignore"
+      }
+    }
+  ]
+}
+
+
